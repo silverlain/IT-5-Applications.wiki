@@ -1,1 +1,2 @@
-#
+# [August 2016] Runtime Environment
+Refers to a set of core technologies that actually executes the code for an application. A virtual machine that runs on top of an actual machine and provides machine abstraction to allow programs to run is a form of runtime environment. Java JVM, Adobe Integrated Runtime (AIR), and .NET CLR are runtime environment examples that employ a specific byte code that runs on top of the OS and allows code to be portable without recompilation.
