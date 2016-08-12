@@ -1,2 +1,5 @@
 # [August 2016] Runtime Environment
 Refers to a set of core technologies that actually executes the code for an application. A virtual machine that runs on top of an actual machine and provides machine abstraction to allow programs to run is a form of runtime environment. Java JVM, Adobe Integrated Runtime (AIR), and .NET CLR are runtime environment examples that employ a specific byte code that runs on top of the OS and allows code to be portable without recompilation.
+
+# Spring XD (August 2016)
+Spring XD (eXtreme Data) is a runtime environment for Spring comprising a bin directory with servers that can be started up and interacted with via a shell, developed specifically for the ingestion and processing of big data. The runtime can run on a developer machine, on a client's own servers, on AWS EC2, and on Cloud Foundry. The key components of Spring XD are the Admin and Container servers, with single and multi-node operation.
