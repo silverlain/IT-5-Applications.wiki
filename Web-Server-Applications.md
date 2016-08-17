@@ -1,1 +1,2 @@
-# [August 2016] Web Server
+# [August 2016] Web Server (Application)
+A server application capable of receiving HTTP requests, interpreting them, processing the corresponding HTTP responses, and sending them to the appropriate clients (Web Browsers). An example is Apache Web Server.
